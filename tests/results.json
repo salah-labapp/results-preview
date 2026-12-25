@@ -1,0 +1,2498 @@
+[
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/831"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/9af"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/24c"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/22c"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/3e9"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/d44"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "chromium",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/8ee"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 1,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/e94"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 2,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/391"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "mobile390",
+  "run": 3,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/947"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 1,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/22d"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 2,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "home: 3 واجهات ظاهرة",
+  "ok": true,
+  "detail": "tiles=3"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "home: اتجاه الصفحة من اليمين لليسار",
+  "ok": true,
+  "detail": "direction=rtl"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: كود موجود يعرض 5 ملفات",
+  "ok": true,
+  "detail": "files=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: تحميل وطباعة لكل ملف",
+  "ok": true,
+  "detail": "dl=5"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: عارض الملف يفتح PDF",
+  "ok": true,
+  "detail": "src=blob:http://127.0.0.1:8099/dbb"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: كود غير موجود برسالة واضحة",
+  "ok": true,
+  "detail": "مفيش نتيجة مطابقة للبيانات دي. اتأكد من رقم الموبايل والكود — هتلاقيهم على كارت النتيجة أو في رسالة الواتساب."
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: 6 محاولات خاطئة ومفيش أي قفل",
+  "ok": true,
+  "detail": "زر البحث لسه شغال"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: كود جاري التنفيذ يعرض حالة الانتظار",
+  "ok": true,
+  "detail": "●●●\nنتيجتك لسه جاري تنفيذها\n\nالنتيجة بتظهر هنا أول ما تكون ج"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "patient: بعد ما النتيجة تجهز بتظهر فورًا",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: كود جديد حالته «جاري التنفيذ»",
+  "ok": true,
+  "detail": "chip=جاري التنفيذ"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: بعد رفع ملفين الحالة «جاهزة»",
+  "ok": true,
+  "detail": "chip=جاهزة"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها الكود",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها لينك الموقع",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: رسالة واتساب فيها لينك تطبيق المرضى",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "reception: زر واتساب يفتح wa.me بالرقم الصحيح",
+  "ok": true,
+  "detail": "https://wa.me/201012345678?text=%D9%85%D8%B9%D8%A7%D9%85%D9%"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "admin: كل الأكواد ظاهرة (6 تجربة + 1 جديد)",
+  "ok": true,
+  "detail": "rows=7"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "admin: البحث يفلتر",
+  "ok": true,
+  "detail": "rows=1"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "admin: تصدير CSV",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "admin: نسخة احتياطية JSON",
+  "ok": true,
+  "detail": "[\"alnour-results-2026-12-25-0251.csv\",\"alnour-results-2026-12-25-0251.json\"]"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "time: مفيش أي وقت بصيغة 24 ساعة",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "time: الوقت مكتوب صباحًا/ظهرًا/مساءً",
+  "ok": true,
+  "detail": "معامل النور\nللتحاليل الطبية وأمراض الدم\nالرئيسية\nالاستقبال\nنتيجتي\nالإدارة\nاعرف ن"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "ux: مفيش رسالة «حاول بعدين» ولا حد للمحاولات",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "perf: مفيش أي طلب لخدمة خارجية",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "js: مفيش أخطاء في الكونسول",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "layout: مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ },
+ {
+  "engine": "firefox",
+  "viewport": "desktop1280",
+  "run": 3,
+  "test": "layout: صفحة المريض مفيش سكرول أفقي",
+  "ok": true,
+  "detail": "overflow=0px"
+ }
+]
